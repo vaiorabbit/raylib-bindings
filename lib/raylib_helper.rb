@@ -13,11 +13,7 @@ module Raylib
     end
 
     def self.from_u32(rgba = 255)
-      r = (rgba >> 24) & 0xFF
-      g = (rgba >> 16) & 0xFF
-      b = (rgba >>  8) & 0xFF
-      a = (rgba >>  0) & 0xFF
-      Color.new.set(r, g, b, a)
+      Color.new.set_u32(rgba)
     end
 
     def set(r, g, b, a)
@@ -28,7 +24,7 @@ module Raylib
       self
     end
 
-    def self.set(rgba)
+    def set_u32(rgba)
       self[:r] = (rgba >> 24) & 0xFF
       self[:g] = (rgba >> 16) & 0xFF
       self[:b] = (rgba >>  8) & 0xFF
