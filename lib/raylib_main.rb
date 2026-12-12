@@ -335,6 +335,7 @@ module Raylib
   CUBEMAP_LAYOUT_LINE_HORIZONTAL = 2     # Layout is defined by a horizontal line with faces
   CUBEMAP_LAYOUT_CROSS_THREE_BY_FOUR = 3 # Layout is defined by a 3x4 cross with cubemap faces
   CUBEMAP_LAYOUT_CROSS_FOUR_BY_THREE = 4 # Layout is defined by a 4x3 cross with cubemap faces
+  CUBEMAP_LAYOUT_PANORAMA = 5            # Layout is defined by a 2:1 equirectangular panorama image
 
   # enum FontType
   # Font type, defines generation method
@@ -1403,6 +1404,12 @@ module Raylib
       #   GetClipboardText : Get clipboard text content
       #   @return [const char *]
       [:GetClipboardText, :GetClipboardText, [], :pointer],
+
+      # @!method SetClipboardImage(image)
+      #   SetClipboardImage : Set clipboard image content
+      #   @param image [Image]
+      #   @return [bool]
+      [:SetClipboardImage, :SetClipboardImage, [Image.by_value], :bool],
 
       # @!method GetClipboardImage()
       #   GetClipboardImage : Get clipboard image content

@@ -1109,6 +1109,14 @@ module Raylib
       #   @return [void]
       [:rlGetGlTextureFormats, :rlGetGlTextureFormats, [:int, :pointer, :pointer, :pointer], :void],
 
+      # @!method rlGetPixelDataSize(width, height, format)
+      #   rlGetPixelDataSize : Get pixel data size in bytes (image or texture)
+      #   @param width [int]
+      #   @param height [int]
+      #   @param format [int]
+      #   @return [int]
+      [:rlGetPixelDataSize, :rlGetPixelDataSize, [:int, :int, :int], :int],
+
       # @!method rlGetPixelFormatName(format)
       #   rlGetPixelFormatName : Get name string for pixel format
       #   @param format [unsigned int]

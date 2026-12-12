@@ -737,9 +737,9 @@
           "description": "Vertex indices (in case vertex data comes indexed) (6 indices per quad)"
         },
         {
-          "type": "#endif[5]",
-          "name": "vboId",
-          "description": "OpenGL Vertex Buffer Objects id (5 types of vertex data)"
+          "type": "",
+          "name": "",
+          "description": ""
         },
         {
           "type": "unsigned int",
@@ -2951,6 +2951,25 @@
         {
           "type": "unsigned int *",
           "name": "glType"
+        }
+      ]
+    },
+    {
+      "name": "rlGetPixelDataSize",
+      "description": "Get pixel data size in bytes (image or texture)",
+      "returnType": "int",
+      "params": [
+        {
+          "type": "int",
+          "name": "width"
+        },
+        {
+          "type": "int",
+          "name": "height"
+        },
+        {
+          "type": "int",
+          "name": "format"
         }
       ]
     },

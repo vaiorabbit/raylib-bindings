@@ -3,15 +3,15 @@
 # Yet another raylib wrapper for Ruby #
 
 *   Created : 2021-10-17
-*   Last modified : 2026-11-22
+*   Last modified : 2026-12-12
 
 Provides Ruby bindings for raylib-related libraries including:
 
-*   [raylib](https://github.com/raysan5/raylib) version [6.5-dev]( https://github.com/raysan5/raylib/commit/e9ada7551588220bfa2ad18e85a48e162b897138 )
+*   [raylib](https://github.com/raysan5/raylib) version [6.5-dev]( https://github.com/raysan5/raylib/commit/4f1cc5e82e53dc52840a9feb6c866a7ed3b632cf )
     *   raylib
     *   raymath
     *   rlgl
-*   [raygui](https://github.com/raysan5/raygui) version [5.1-dev]( https://github.com/raysan5/raygui/commit/2a3c4790c6a887075ee192e44892916ed210c2e6 )
+*   [raygui](https://github.com/raysan5/raygui) version [5.1-dev]( https://github.com/raysan5/raygui/commit/8b9ac6a6ec4497ae0ddb86a62af814ebad607ba8 )
 *   [Physac](https://github.com/raysan5/physac) version [1.1]( https://github.com/raysan5/physac/commit/4a8e17f263fb8e1150b3fbafc96f880c7d7a4833 )
 
 <img src="https://raw.githubusercontent.com/vaiorabbit/raylib-bindings/main/doc/bitmap_font_rb.png" width="125"> <img src="https://raw.githubusercontent.com/vaiorabbit/raylib-bindings/main/doc/game_of_life_simple_rb.png" width="125"> <img src="https://raw.githubusercontent.com/vaiorabbit/raylib-bindings/main/doc/lissajous_curve_rb.png" width="125"> <img src="https://raw.githubusercontent.com/vaiorabbit/raylib-bindings/main/doc/procedural_texture_rb.png" width="125"> <img src="https://raw.githubusercontent.com/vaiorabbit/raylib-bindings/main/doc/reversi_board_rb.png" width="125"> <img src="https://raw.githubusercontent.com/vaiorabbit/raylib-bindings/main/doc/utf8_font_rb.png" width="125">
