@@ -24,7 +24,8 @@ if __FILE__ == $PROGRAM_NAME
 
   # Loading font data from memory data
   # Parameters > font size: 16, no glyphs array provided (0), glyphs count: 95 (autogenerate chars array)
-  fontDefault.glyphs = LoadFontData(fileData, fileSize.read_int, 16, nil, 95, FONT_DEFAULT)
+  glyphCount_buf = FFI::MemoryPointer.new(:int, 1)
+  fontDefault.glyphs = LoadFontData(fileData, fileSize.read_int, 16, nil, 95, FONT_DEFAULT, glyphCount_buf)
   fontDefault_recs_buf = FFI::MemoryPointer.new(:pointer, 1)
   atlas = GenImageFontAtlas(fontDefault.glyphs, fontDefault_recs_buf, 95, 16, 4, 0)
   fontDefault.recs = fontDefault_recs_buf.read_pointer
@@ -36,7 +37,8 @@ if __FILE__ == $PROGRAM_NAME
   fontSDF.baseSize = 16
   fontSDF.glyphCount = 95
   # Parameters > font size: 16, no glyphs array provided (0), glyphs count: 0 (defaults to 95)
-  fontSDF.glyphs = LoadFontData(fileData, fileSize.read_int, 16, nil, 0, FONT_SDF)
+  glyphCount_sdf_buf = FFI::MemoryPointer.new(:int, 1)
+  fontSDF.glyphs = LoadFontData(fileData, fileSize.read_int, 16, nil, 0, FONT_SDF, glyphCount_sdf_buf)
   # Parameters > glyphs count: 95, font size: 16, glyphs padding in image: 0 px, pack method: 1 (Skyline algorythm)
   fontSDF_recs_buf = FFI::MemoryPointer.new(:pointer, 1)
   atlas = GenImageFontAtlas(fontSDF.glyphs, fontSDF_recs_buf, 95, 16, 0, 1)

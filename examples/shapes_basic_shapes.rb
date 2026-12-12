@@ -13,7 +13,7 @@ if __FILE__ == $PROGRAM_NAME
 
     # Circle shapes and lines
     DrawCircle(screenWidth/5, 120, 35, DARKBLUE)
-    DrawCircleGradient(screenWidth/5, 220, 60, GREEN, SKYBLUE)
+    DrawCircleGradient(Vector2.create(screenWidth/5, 220), 60, GREEN, SKYBLUE)
     DrawCircleLines(screenWidth/5, 340, 80, DARKBLUE)
 
     # Rectangle shapes and ines

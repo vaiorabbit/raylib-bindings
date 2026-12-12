@@ -332,7 +332,7 @@ module Raylib
     # GetModelBoneCount (ruby raylib original)
     # @return [int]
     def bone_count
-      self[:boneCount]
+      self[:skeleton][:boneCount]
     end
 
     # @return BoneInfo
